@@ -9,7 +9,7 @@ android {
     defaultConfig {
         applicationId "hoangtran.tran.hoangtranlab8"
         minSdk 30
-        targetSdk 35
+        targetSdk 31
         versionCode 1
         versionName "1.0"
 
