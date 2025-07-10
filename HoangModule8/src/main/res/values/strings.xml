@@ -34,6 +34,31 @@
     <string name="api_32_or_lower">API 32 or lower</string>
     <string name="permission_denied1">Permission Denied (</string>
     <string name="api_level">") - API Level: "</string>
+    <string name="profile">Profile</string>
+    <string name="enter_email">Enter email</string>
+    <string name="enter_student_id">Enter student id (digits only)</string>
+    <string name="email">Email:</string>
+    <string name="id">ID: </string>
+    <string name="checkbox2">CheckBox</string>
+    <string name="userdata">UserData</string>
+    <string name="hh_mm_ss_a">hh:mm:ss a</string>
+    <string name="gmt">GMT</string>
+    <string name="current_date_and_time">Current date and time (</string>
+    <string name="in_gmt">) in GMT</string>
+    <string name="ok">OK</string>
+    <string name="invalid_email_format">Invalid email format</string>
+    <string name="enter_at_least_6_digits">Enter at least 6 digits</string>
+    <string name="checkbox">"Checkbox: "</string>
+    <string name="email1">"\nEmail: "</string>
+    <string name="id1">"\nID: "</string>
+    <string name="dismiss">Dismiss</string>
+    <string name="a_za_z0_9_a_za_z0_9_com">^[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+\\.com$</string>
+    <string name="checkbox1">checkbox</string>
+    <string name="email2">email</string>
+    <string name="id2">id</string>
+    <string name="light_green">#d2f8d2</string>
+
+
 
 
 
