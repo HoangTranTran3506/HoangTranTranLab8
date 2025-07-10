@@ -71,6 +71,7 @@ public class ShareFragment extends Fragment {
     private void validateAndSaveData() {
         String email = emailEditText.getText().toString().trim();
         String id = idEditText.getText().toString().trim();
+        boolean isChecked = checkBox.isChecked(); // This checks the checkbox state
 
         if (!isValidEmail(email)) {
             emailEditText.setError(getString(R.string.invalid_email_format));
@@ -87,7 +88,7 @@ public class ShareFragment extends Fragment {
         saveData(checkBox.isChecked(), email, Integer.parseInt(id));
         clearFields();
 
-        String snackbarMessage = getString(R.string.checkbox) + checkBox.isChecked() + getString(R.string.email1) + email + getString(R.string.id1) + id;
+        String snackbarMessage = getString(R.string.checkbox) + isChecked + getString(R.string.email1) + email + getString(R.string.id1) + id;
         Snackbar.make(requireView(), snackbarMessage, Snackbar.LENGTH_INDEFINITE)
                 .setAction(R.string.dismiss, v -> {
                 })
