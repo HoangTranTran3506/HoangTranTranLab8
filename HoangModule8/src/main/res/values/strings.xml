@@ -17,5 +17,11 @@
     <string name="youtube">https://www.youtube.com/watch?v=dQw4w9WgXcQ</string>
     <string name="youtube_link">com.google.android.youtube</string>
     <string name="no">No</string>
+    <string name="name_id">Hoang Tran Tran\nStudent id: N01613506</string>
+    <string name="change_image">Change Image</string>
+    <string name="clicks">"Hoang Tran Tram - Clicks: "</string>
+    <string name="todo">TODO</string>
+
+
 
 </resources>
