@@ -1,4 +1,13 @@
 <!--HoangTranTran - N01613506 -->
 <resources>
     <string name="app_name">HoangTranLab8</string>
+    <string name="open_nav">Ouvrir le tiroir de navigation</string>
+    <string name="close_nav">Fermer le tiroir de navigation</string>
+    <string name="home">Maison</string>
+    <string name="settings">Paramètres</string>
+    <string name="share">Partager</string>
+    <string name="about">À propos de nous</string>
+    <string name="logout">Se déconnecter</string>
+    <string name="full_name">Hoang Tran Tran</string>
+    <string name="mail">hoang.tran@humber.ca</string>
 </resources>
