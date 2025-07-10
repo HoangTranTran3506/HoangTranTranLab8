@@ -10,5 +10,12 @@
     <string name="logout">Log out</string>
     <string name="full_name">Hoang Tran Tran</string>
     <string name="mail">hoang.tran@humber.ca</string>
+    <string name="navigation_drawer_open">awd</string>
+    <string name="navigation_drawer_close">dwa</string>
+    <string name="exit">Do you want to exit the app?</string>
+    <string name="yes">Yes</string>
+    <string name="youtube">https://www.youtube.com/watch?v=dQw4w9WgXcQ</string>
+    <string name="youtube_link">com.google.android.youtube</string>
+    <string name="no">No</string>
 
 </resources>

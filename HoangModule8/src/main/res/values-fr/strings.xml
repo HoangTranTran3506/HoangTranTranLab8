@@ -10,4 +10,11 @@
     <string name="logout">Se déconnecter</string>
     <string name="full_name">Hoang Tran Tran</string>
     <string name="mail">hoang.tran@humber.ca</string>
+    <string name="navigation_drawer_open">awd</string>
+    <string name="navigation_drawer_close">dwa</string>
+    <string name="exit">Voulez-vous quitter lapplication ?</string>
+    <string name="yes">Oui</string>
+    <string name="youtube">https://www.youtube.com/watch?v=dQw4w9WgXcQ</string>
+    <string name="youtube_link">com.google.android.youtube</string>
+    <string name="no">Non</string>
 </resources>
