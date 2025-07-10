@@ -57,6 +57,18 @@
     <string name="email2">email</string>
     <string name="id2">id</string>
     <string name="light_green">#d2f8d2</string>
+    <string name="first_name">Hoang Tran</string>
+    <string name="last_name">Tran</string>
+    <string name="no_data">NO DATA</string>
+    <string name="auto_orientation">Auto Orientation</string>
+    <string name="portrait_locked">Portrait Locked</string>
+    <string name="name">, Hoang Tran Tran</string>
+    <string name="counter1">"Counter: "</string>
+    <string name="counter2">counter</string>
+    <string name="checkbox_checked">"Checkbox Checked: "</string>
+    <string name="email3">"\nEmail: "</string>
+    <string name="id3">"\nID: "</string>
+
 
 
 

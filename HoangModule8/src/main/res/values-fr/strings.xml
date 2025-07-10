@@ -3,7 +3,7 @@
     <string name="app_name">HoangTranLab8</string>
     <string name="open_nav">Ouvrir le tiroir de navigation</string>
     <string name="close_nav">Fermer le tiroir de navigation</string>
-    <string name="home">Maison</string>
+    <string name="home">Accueil</string>
     <string name="settings">Paramètres</string>
     <string name="share">Partager</string>
     <string name="about">À propos de nous</string>
@@ -57,5 +57,17 @@
     <string name="email2">email</string>
     <string name="id2">id</string>
     <string name="light_green">#d2f8d2</string>
+    <string name="first_name">Hoang Tran</string>
+    <string name="last_name">Tran</string>
+    <string name="no_data">PAS DE DONNÉES</string>
+    <string name="auto_orientation">Orientation automatique</string>
+    <string name="portrait_locked">Portrait verrouillé</string>
+    <string name="name">, Hoang Tran Tran</string>
+    <string name="counter1">"Compteur: "</string>
+    <string name="counter2">compteur</string>
+    <string name="checkbox_checked">"Case cochée: "</string>
+    <string name="email3">"\nEmail: "</string>
+    <string name="id3">"\nID: "</string>
+
 
 </resources>
