@@ -20,5 +20,18 @@
     <string name="name_id">Hoang Tran Tran\nStudent id: N01613506</string>
     <string name="change_image">Changer limage</string>
     <string name="clicks">"Hoang Tran Tram - Clics: "</string>
+    <string name="access_photos">Accéder aux photos</string>
     <string name="todo">À faire</string>
+    <string name="permission_allowed_please_pick_random_image">Permission accordée ! Veuillez choisir une image aléatoire</string>
+    <string name="permission_denied">Permission refusée</string>
+    <string name="permission_required">Permission requise</string>
+    <string name="this_app_need_permission">Cette application a besoin dune permission pour accéder aux photos. Veuillez lactiver dans les paramètres.</string>
+    <string name="open_settings">Ouvrir les paramètres</string>
+    <string name="package1">paquet</string>
+    <string name="cancel">Annuler</string>
+    <string name="no_images_found">Aucune image trouvée sur lappareil.</string>
+    <string name="api_33_or_higher">API 33 ou supérieur</string>
+    <string name="api_32_or_lower">API 32 ou inférieur</string>
+    <string name="permission_denied1">Permission refusée (</string>
+    <string name="api_level">") - Niveau Level: "</string>
 </resources>

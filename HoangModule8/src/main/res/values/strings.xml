@@ -21,6 +21,21 @@
     <string name="change_image">Change Image</string>
     <string name="clicks">"Hoang Tran Tram - Clicks: "</string>
     <string name="todo">TODO</string>
+    <string name="access_photos">Access Photos</string>
+    <string name="permission_allowed_please_pick_random_image">Permission Allowed! PLease Pick Random Image</string>
+    <string name="permission_denied">Permission Denied</string>
+    <string name="permission_required">Permission Required</string>
+    <string name="this_app_need_permission">This app needs permission to access photos. Please enable it in app settings.</string>
+    <string name="open_settings">Open Settings</string>
+    <string name="package1">package</string>
+    <string name="cancel">Cancel</string>
+    <string name="no_images_found">No images found on the device.</string>
+    <string name="api_33_or_higher">API 33 or higher</string>
+    <string name="api_32_or_lower">API 32 or lower</string>
+    <string name="permission_denied1">Permission Denied (</string>
+    <string name="api_level">") - API Level: "</string>
+
+
 
 
 
