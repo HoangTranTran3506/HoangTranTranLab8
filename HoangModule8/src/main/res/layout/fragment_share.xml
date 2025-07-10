@@ -108,7 +108,7 @@
         android:layout_width="319dp"
         android:layout_height="179dp"
         android:contentDescription="@string/todo"
-        android:src="@drawable/kite"
+        android:src="@drawable/cake"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.497"
